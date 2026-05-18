@@ -1,0 +1,14 @@
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\NexaCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\NexaCode.AssemblyInfoInputs.cache
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\NexaCode.AssemblyInfo.cs
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\NexaCode.csproj.CoreCompileInputs.cache
+C:\Users\elfab\source\repos\NexaCode\bin\Debug\net10.0\TaskManagerApp.exe
+C:\Users\elfab\source\repos\NexaCode\bin\Debug\net10.0\TaskManagerApp.deps.json
+C:\Users\elfab\source\repos\NexaCode\bin\Debug\net10.0\TaskManagerApp.runtimeconfig.json
+C:\Users\elfab\source\repos\NexaCode\bin\Debug\net10.0\TaskManagerApp.dll
+C:\Users\elfab\source\repos\NexaCode\bin\Debug\net10.0\TaskManagerApp.pdb
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\TaskManagerApp.dll
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\refint\TaskManagerApp.dll
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\TaskManagerApp.pdb
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\NexaCode.genruntimeconfig.cache
+C:\Users\elfab\source\repos\NexaCode\obj\Debug\net10.0\ref\TaskManagerApp.dll
